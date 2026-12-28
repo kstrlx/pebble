@@ -1,7 +1,7 @@
 # Releasing a new Pebble
 
 - **Theme change** (`chrome/`, `user.js`, `tools/`): bump `VERSION`. Macs with auto-update pick
-  it up within an hour, next time Firefox is closed.
+  it up within an hour and it shows the next time Firefox starts.
 - **Add-on change** (`addon/`): bump `"version"` in `addon/manifest.json`. The "Release Pebble
   Studio" Action signs it with Mozilla, makes a release and updates `updates.json`. Firefox installs
   it by itself within a day (or about:addons > gear > Check for Updates).

@@ -53,7 +53,7 @@ PLIST
 remove_old_agent
 launchctl bootout "gui/$(id -u)" "$AGENT" 2>/dev/null || true
 launchctl bootstrap "gui/$(id -u)" "$AGENT"
-echo "Background updates are on (checks every hour, only installs while Firefox is closed)."
+echo "Background updates are on (checks every hour, new versions show after you restart Firefox)."
 
 if [ -n "$prof" ] && grep -q '"id":"pebble-studio@brax.local"' "$prof/extensions.json" 2>/dev/null; then
   open -a Firefox

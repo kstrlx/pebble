@@ -14,7 +14,7 @@ curl -fsSL https://raw.githubusercontent.com/kstrlx/pebble/main/tools/autoupdate
 ```
 
 It installs the theme, adds the Pebble add-on to Firefox, and checks for updates every hour.
-New versions go in quietly while Firefox is closed. The add-on updates through Firefox.
+New versions go in quietly and show the next time you restart Firefox. The add-on updates through Firefox.
 
 Linux: run `bash tools/update-pebble.sh` from a copy of this repo.
 
